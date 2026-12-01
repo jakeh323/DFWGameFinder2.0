@@ -408,6 +408,7 @@ PUBLISHED_PLAYOFF_PAGES = {
     12: "https://txhsfb.net/?p=29290",
     13: "https://txhsfb.net/?p=29577",
     14: "https://txhsfb.net/?p=30121",
+    15: "https://txhsfb.net/?p=30405",
 }
 
 def playoff_page(week):
@@ -428,10 +429,10 @@ def playoff_page(week):
             continue
         soup = BeautifulSoup(resp.text, "html.parser")
         for a in soup.select("a[href]"):
-            label = re.sub(r"\\s+", " ", a.get_text(" ", strip=True))
-            if not (re.search(rf"\\b{YEAR}\\b", label)
-                    and re.search(rf"\\bWeek\\s+{week}\\b", label, re.I)
-                    and re.search(r"\\bSchedules?\\b", label, re.I)):
+            label = re.sub(r"\s+", " ", a.get_text(" ", strip=True))
+            if not (re.search(rf"\b{YEAR}\b", label)
+                    and re.search(rf"\bWeek\s+{week}\b", label, re.I)
+                    and re.search(r"\bSchedules?\b", label, re.I)):
                 continue
             href = urljoin(PLAYOFF_BASE, a.get("href", ""))
             if urlparse(href).netloc.lower() == "txhsfb.net":
