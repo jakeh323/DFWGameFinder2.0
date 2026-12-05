@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-01T04:26:46.562986+00:00",
+  "updatedAt": "2026-12-05T21:54:35.107138+00:00",
   "methodology": {
     "actualPerformance": "35% opponent-adjusted win/loss, 30% strength of schedule, 20% capped scoring margin, 15% recent performance",
     "preseasonBlend": "Preseason seed influence phases out over the first five completed games",
@@ -30,7 +30,7 @@
       "strengthOfSchedule": 72.1,
       "avgScoringMargin": 32.0,
       "recentForm": 100.0,
-      "preseasonSeed": 72.3,
+      "preseasonSeed": 72.2,
       "stateRank": 2,
       "classRank": 2
     },
@@ -57,7 +57,7 @@
       "strengthOfSchedule": 70.2,
       "avgScoringMargin": 33.4,
       "recentForm": 100.0,
-      "preseasonSeed": 80.9,
+      "preseasonSeed": 80.8,
       "stateRank": 4,
       "classRank": 1
     },
@@ -85,7 +85,7 @@
       "strengthOfSchedule": 69.9,
       "avgScoringMargin": 31.1,
       "recentForm": 100.0,
-      "preseasonSeed": 90.9,
+      "preseasonSeed": 90.7,
       "stateRank": 6,
       "classRank": 1
     },
@@ -155,7 +155,7 @@
       "strengthOfSchedule": 69.9,
       "avgScoringMargin": 29.1,
       "recentForm": 100.0,
-      "preseasonSeed": 71.8,
+      "preseasonSeed": 71.7,
       "stateRank": 11,
       "classRank": 4
     },
@@ -211,7 +211,7 @@
       "strengthOfSchedule": 70.3,
       "avgScoringMargin": 27.2,
       "recentForm": 100.0,
-      "preseasonSeed": 91.6,
+      "preseasonSeed": 91.4,
       "stateRank": 15,
       "classRank": 3
     },
@@ -225,7 +225,7 @@
       "strengthOfSchedule": 65.9,
       "avgScoringMargin": 32.1,
       "recentForm": 100.0,
-      "preseasonSeed": 86.7,
+      "preseasonSeed": 86.5,
       "stateRank": 16,
       "classRank": 3
     },
@@ -308,7 +308,7 @@
       "strengthOfSchedule": 68.4,
       "avgScoringMargin": 27.5,
       "recentForm": 100.0,
-      "preseasonSeed": 74.0,
+      "preseasonSeed": 73.8,
       "stateRank": 22,
       "classRank": 8
     },
@@ -322,7 +322,7 @@
       "strengthOfSchedule": 67.3,
       "avgScoringMargin": 28.3,
       "recentForm": 100.0,
-      "preseasonSeed": 90.9,
+      "preseasonSeed": 90.4,
       "stateRank": 23,
       "classRank": 5
     },
@@ -336,7 +336,7 @@
       "strengthOfSchedule": 65.6,
       "avgScoringMargin": 30.4,
       "recentForm": 100.0,
-      "preseasonSeed": 71.5,
+      "preseasonSeed": 71.4,
       "stateRank": 24,
       "classRank": 5
     },
@@ -476,7 +476,7 @@
       "strengthOfSchedule": 66.6,
       "avgScoringMargin": 26.9,
       "recentForm": 100.0,
-      "preseasonSeed": 80.8,
+      "preseasonSeed": 81.3,
       "stateRank": 34,
       "classRank": 5
     },
@@ -751,7 +751,7 @@
       "strengthOfSchedule": 61.1,
       "avgScoringMargin": 26.8,
       "recentForm": 100.0,
-      "preseasonSeed": 86.0,
+      "preseasonSeed": 86.6,
       "stateRank": 54,
       "classRank": 11
     },
@@ -765,7 +765,7 @@
       "strengthOfSchedule": 72.2,
       "avgScoringMargin": 28.4,
       "recentForm": 100.0,
-      "preseasonSeed": 77.9,
+      "preseasonSeed": 78.3,
       "stateRank": 55,
       "classRank": 8
     },
@@ -793,7 +793,7 @@
       "strengthOfSchedule": 72.8,
       "avgScoringMargin": 26.2,
       "recentForm": 100.0,
-      "preseasonSeed": 86.1,
+      "preseasonSeed": 86.0,
       "stateRank": 57,
       "classRank": 12
     },
@@ -904,7 +904,7 @@
       "strengthOfSchedule": 71.2,
       "avgScoringMargin": 28.4,
       "recentForm": 100.0,
-      "preseasonSeed": 82.3,
+      "preseasonSeed": 82.8,
       "stateRank": 65,
       "classRank": 7
     },
@@ -918,7 +918,7 @@
       "strengthOfSchedule": 72.7,
       "avgScoringMargin": 25.3,
       "recentForm": 100.0,
-      "preseasonSeed": 84.1,
+      "preseasonSeed": 84.8,
       "stateRank": 66,
       "classRank": 8
     },
@@ -1056,7 +1056,7 @@
       "strengthOfSchedule": 64.2,
       "avgScoringMargin": 18.6,
       "recentForm": 100.0,
-      "preseasonSeed": 79.0,
+      "preseasonSeed": 79.3,
       "stateRank": 76,
       "classRank": 10
     },
@@ -1084,7 +1084,7 @@
       "strengthOfSchedule": 76.2,
       "avgScoringMargin": 18.9,
       "recentForm": 100.0,
-      "preseasonSeed": 83.9,
+      "preseasonSeed": 84.1,
       "stateRank": 78,
       "classRank": 13
     },
@@ -1137,7 +1137,7 @@
       "strengthOfSchedule": 73.9,
       "avgScoringMargin": 20.8,
       "recentForm": 100.0,
-      "preseasonSeed": 73.5,
+      "preseasonSeed": 73.4,
       "stateRank": 82,
       "classRank": 13
     },
@@ -1289,7 +1289,7 @@
       "strengthOfSchedule": 63.7,
       "avgScoringMargin": 30.3,
       "recentForm": 100.0,
-      "preseasonSeed": 83.0,
+      "preseasonSeed": 83.3,
       "stateRank": 93,
       "classRank": 18
     },
@@ -1358,7 +1358,7 @@
       "strengthOfSchedule": 73.0,
       "avgScoringMargin": 18.3,
       "recentForm": 100.0,
-      "preseasonSeed": 75.6,
+      "preseasonSeed": 75.5,
       "stateRank": 98,
       "classRank": 9
     },
@@ -1399,7 +1399,7 @@
       "strengthOfSchedule": 71.6,
       "avgScoringMargin": 19.2,
       "recentForm": 100.0,
-      "preseasonSeed": 89.4,
+      "preseasonSeed": 89.7,
       "stateRank": 101,
       "classRank": 19
     },
@@ -1427,7 +1427,7 @@
       "strengthOfSchedule": 67.8,
       "avgScoringMargin": 22.8,
       "recentForm": 100.0,
-      "preseasonSeed": 81.0,
+      "preseasonSeed": 81.3,
       "stateRank": 103,
       "classRank": 18
     },
@@ -1690,7 +1690,7 @@
       "strengthOfSchedule": 71.2,
       "avgScoringMargin": 16.9,
       "recentForm": 100.0,
-      "preseasonSeed": 80.9,
+      "preseasonSeed": 81.3,
       "stateRank": 122,
       "classRank": 20
     },
@@ -1718,7 +1718,7 @@
       "strengthOfSchedule": 64.9,
       "avgScoringMargin": 25.1,
       "recentForm": 100.0,
-      "preseasonSeed": 75.5,
+      "preseasonSeed": 75.4,
       "stateRank": 124,
       "classRank": 15
     },
@@ -1814,7 +1814,7 @@
       "strengthOfSchedule": 60.7,
       "avgScoringMargin": 26.4,
       "recentForm": 100.0,
-      "preseasonSeed": 73.5,
+      "preseasonSeed": 73.4,
       "stateRank": 131,
       "classRank": 17
     },
@@ -1966,7 +1966,7 @@
       "strengthOfSchedule": 58.6,
       "avgScoringMargin": 25.9,
       "recentForm": 100.0,
-      "preseasonSeed": 73.9,
+      "preseasonSeed": 73.8,
       "stateRank": 142,
       "classRank": 19
     },
@@ -2198,7 +2198,7 @@
       "strengthOfSchedule": 75.6,
       "avgScoringMargin": 23.5,
       "recentForm": 66.7,
-      "preseasonSeed": 85.6,
+      "preseasonSeed": 85.4,
       "stateRank": 159,
       "classRank": 19
     },
@@ -2428,7 +2428,7 @@
       "strengthOfSchedule": 76.0,
       "avgScoringMargin": 14.1,
       "recentForm": 100.0,
-      "preseasonSeed": 78.8,
+      "preseasonSeed": 78.7,
       "stateRank": 176,
       "classRank": 21
     },
@@ -2606,7 +2606,7 @@
       "strengthOfSchedule": 68.5,
       "avgScoringMargin": 21.0,
       "recentForm": 100.0,
-      "preseasonSeed": 82.5,
+      "preseasonSeed": 83.0,
       "stateRank": 189,
       "classRank": 30
     },
@@ -2633,7 +2633,7 @@
       "strengthOfSchedule": 70.9,
       "avgScoringMargin": 18.0,
       "recentForm": 100.0,
-      "preseasonSeed": 88.7,
+      "preseasonSeed": 89.1,
       "stateRank": 191,
       "classRank": 31
     },
@@ -2674,7 +2674,7 @@
       "strengthOfSchedule": 73.6,
       "avgScoringMargin": 14.3,
       "recentForm": 100.0,
-      "preseasonSeed": 90.4,
+      "preseasonSeed": 90.6,
       "stateRank": 194,
       "classRank": 25
     },
@@ -2688,7 +2688,7 @@
       "strengthOfSchedule": 63.7,
       "avgScoringMargin": 29.2,
       "recentForm": 66.7,
-      "preseasonSeed": 81.3,
+      "preseasonSeed": 81.6,
       "stateRank": 195,
       "classRank": 26
     },
@@ -2728,7 +2728,7 @@
       "strengthOfSchedule": 75.3,
       "avgScoringMargin": 11.3,
       "recentForm": 100.0,
-      "preseasonSeed": 89.5,
+      "preseasonSeed": 89.8,
       "stateRank": 198,
       "classRank": 33
     },
@@ -3958,7 +3958,7 @@
       "strengthOfSchedule": 68.4,
       "avgScoringMargin": 13.2,
       "recentForm": 100.0,
-      "preseasonSeed": 80.4,
+      "preseasonSeed": 80.7,
       "stateRank": 290,
       "classRank": 35
     },
@@ -4257,7 +4257,7 @@
       "strengthOfSchedule": 65.2,
       "avgScoringMargin": 15.1,
       "recentForm": 100.0,
-      "preseasonSeed": 76.6,
+      "preseasonSeed": 76.5,
       "stateRank": 312,
       "classRank": 31
     },
@@ -5014,7 +5014,7 @@
       "strengthOfSchedule": 70.4,
       "avgScoringMargin": 19.3,
       "recentForm": 100.0,
-      "preseasonSeed": 84.0,
+      "preseasonSeed": 84.3,
       "stateRank": 367,
       "classRank": 50
     },
@@ -5928,7 +5928,7 @@
       "strengthOfSchedule": 73.9,
       "avgScoringMargin": 8.9,
       "recentForm": 100.0,
-      "preseasonSeed": 91.4,
+      "preseasonSeed": 91.2,
       "stateRank": 435,
       "classRank": 58
     },
@@ -6067,7 +6067,7 @@
       "strengthOfSchedule": 68.4,
       "avgScoringMargin": 17.7,
       "recentForm": 66.7,
-      "preseasonSeed": 71.6,
+      "preseasonSeed": 71.5,
       "stateRank": 445,
       "classRank": 38
     },
@@ -6095,7 +6095,7 @@
       "strengthOfSchedule": 73.8,
       "avgScoringMargin": 11.3,
       "recentForm": 66.7,
-      "preseasonSeed": 79.3,
+      "preseasonSeed": 79.7,
       "stateRank": 447,
       "classRank": 44
     },
@@ -6471,7 +6471,7 @@
       "strengthOfSchedule": 74.0,
       "avgScoringMargin": 6.9,
       "recentForm": 66.7,
-      "preseasonSeed": 77.5,
+      "preseasonSeed": 77.6,
       "stateRank": 474,
       "classRank": 49
     },
@@ -7218,7 +7218,7 @@
       "strengthOfSchedule": 75.4,
       "avgScoringMargin": 8.0,
       "recentForm": 100.0,
-      "preseasonSeed": 74.1,
+      "preseasonSeed": 74.0,
       "stateRank": 528,
       "classRank": 52
     },
@@ -7581,7 +7581,7 @@
       "strengthOfSchedule": 69.0,
       "avgScoringMargin": 15.7,
       "recentForm": 66.7,
-      "preseasonSeed": 78.1,
+      "preseasonSeed": 78.7,
       "stateRank": 555,
       "classRank": 59
     },
@@ -9288,7 +9288,7 @@
       "strengthOfSchedule": 76.0,
       "avgScoringMargin": 9.4,
       "recentForm": 66.7,
-      "preseasonSeed": 92.4,
+      "preseasonSeed": 92.5,
       "stateRank": 681,
       "classRank": 85
     },
@@ -11723,7 +11723,7 @@
       "strengthOfSchedule": 71.1,
       "avgScoringMargin": 6.6,
       "recentForm": 66.7,
-      "preseasonSeed": 75.5,
+      "preseasonSeed": 76.0,
       "stateRank": 859,
       "classRank": 93
     },
@@ -15917,7 +15917,7 @@
       "strengthOfSchedule": 76.6,
       "avgScoringMargin": -0.4,
       "recentForm": 33.3,
-      "preseasonSeed": 78.3,
+      "preseasonSeed": 78.2,
       "stateRank": 1165,
       "classRank": 129
     },
