@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-05T21:54:35.107138+00:00",
+  "updatedAt": "2026-12-08T03:24:05.731786+00:00",
   "methodology": {
     "actualPerformance": "35% opponent-adjusted win/loss, 30% strength of schedule, 20% capped scoring margin, 15% recent performance",
     "preseasonBlend": "Preseason seed influence phases out over the first five completed games",
@@ -85,7 +85,7 @@
       "strengthOfSchedule": 69.9,
       "avgScoringMargin": 31.1,
       "recentForm": 100.0,
-      "preseasonSeed": 90.7,
+      "preseasonSeed": 91.0,
       "stateRank": 6,
       "classRank": 1
     },
@@ -211,7 +211,7 @@
       "strengthOfSchedule": 70.3,
       "avgScoringMargin": 27.2,
       "recentForm": 100.0,
-      "preseasonSeed": 91.4,
+      "preseasonSeed": 91.6,
       "stateRank": 15,
       "classRank": 3
     },
@@ -751,7 +751,7 @@
       "strengthOfSchedule": 61.1,
       "avgScoringMargin": 26.8,
       "recentForm": 100.0,
-      "preseasonSeed": 86.6,
+      "preseasonSeed": 86.8,
       "stateRank": 54,
       "classRank": 11
     },
@@ -1358,7 +1358,7 @@
       "strengthOfSchedule": 73.0,
       "avgScoringMargin": 18.3,
       "recentForm": 100.0,
-      "preseasonSeed": 75.5,
+      "preseasonSeed": 76.0,
       "stateRank": 98,
       "classRank": 9
     },
@@ -2047,7 +2047,7 @@
       "strengthOfSchedule": 66.2,
       "avgScoringMargin": 17.9,
       "recentForm": 100.0,
-      "preseasonSeed": 86.0,
+      "preseasonSeed": 86.3,
       "stateRank": 148,
       "classRank": 23
     },
@@ -2633,7 +2633,7 @@
       "strengthOfSchedule": 70.9,
       "avgScoringMargin": 18.0,
       "recentForm": 100.0,
-      "preseasonSeed": 89.1,
+      "preseasonSeed": 89.4,
       "stateRank": 191,
       "classRank": 31
     },
@@ -7581,7 +7581,7 @@
       "strengthOfSchedule": 69.0,
       "avgScoringMargin": 15.7,
       "recentForm": 66.7,
-      "preseasonSeed": 78.7,
+      "preseasonSeed": 78.6,
       "stateRank": 555,
       "classRank": 59
     },
@@ -9288,7 +9288,7 @@
       "strengthOfSchedule": 76.0,
       "avgScoringMargin": 9.4,
       "recentForm": 66.7,
-      "preseasonSeed": 92.5,
+      "preseasonSeed": 92.7,
       "stateRank": 681,
       "classRank": 85
     },
