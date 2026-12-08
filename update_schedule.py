@@ -409,6 +409,7 @@ PUBLISHED_PLAYOFF_PAGES = {
     13: "https://txhsfb.net/?p=29577",
     14: "https://txhsfb.net/?p=30121",
     15: "https://txhsfb.net/?p=30405",
+    16: "https://txhsfb.net/?p=30656",
 }
 
 def playoff_page(week):
@@ -510,6 +511,9 @@ def add_playoff_games(season, schools, class_by_team):
             raise RuntimeError(f"Published playoff Week {wk} has zero parsed games; refusing to overwrite the saved schedule.")
         for g in round_games:
             # Neutral-site location: approximate stadium city, NEVER use home-team campus.
+            # The publisher uses the school district name for the Birdville FAAC.
+            if norm(g["city"]) == norm("Birdville") and "fine arts" in g["stadium"].lower():
+                g["city"] = "North Richland Hills"
             city_points = by_city.get(norm(g["city"]), [])
             if not city_points:
                 continue
