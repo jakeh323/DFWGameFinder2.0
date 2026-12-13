@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-08T03:24:05.731786+00:00",
+  "updatedAt": "2026-12-13T05:36:37.637853+00:00",
   "methodology": {
     "actualPerformance": "35% opponent-adjusted win/loss, 30% strength of schedule, 20% capped scoring margin, 15% recent performance",
     "preseasonBlend": "Preseason seed influence phases out over the first five completed games",
@@ -476,7 +476,7 @@
       "strengthOfSchedule": 66.6,
       "avgScoringMargin": 26.9,
       "recentForm": 100.0,
-      "preseasonSeed": 81.3,
+      "preseasonSeed": 81.5,
       "stateRank": 34,
       "classRank": 5
     },
@@ -1316,7 +1316,7 @@
       "strengthOfSchedule": 69.9,
       "avgScoringMargin": 22.4,
       "recentForm": 100.0,
-      "preseasonSeed": 81.5,
+      "preseasonSeed": 81.4,
       "stateRank": 95,
       "classRank": 16
     },
@@ -12637,7 +12637,7 @@
       "strengthOfSchedule": 72.7,
       "avgScoringMargin": 1.0,
       "recentForm": 33.3,
-      "preseasonSeed": 82.3,
+      "preseasonSeed": 82.1,
       "stateRank": 925,
       "classRank": 119
     },
