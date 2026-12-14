@@ -412,6 +412,46 @@ PUBLISHED_PLAYOFF_PAGES = {
     16: "https://txhsfb.net/?p=30656",
 }
 
+# Official UIL slate, verified Dec. 14, 2026. Use local Central dates/times.
+# Keep the confirmed snapshot independent of third-party article discovery.
+UIL_FINALS_URL = "https://www.uiltexas.org/football/state"
+UIL_FINALS_2026 = (
+    (16, "11:00 AM", "Matador Motley County", "Strawn"),
+    (16, "2:00 PM", "Jayton", "Gordon"),
+    (16, "7:00 PM", "Windthorst", "Bremond"),
+    (17, "11:00 AM", "Canadian", "Jefferson"),
+    (17, "3:00 PM", "Muenster", "Shiner"),
+    (17, "7:00 PM", "Gunter", "Columbus"),
+    (18, "11:00 AM", "Mansfield Timberview", "Fort Bend Crawford"),
+    (18, "3:00 PM", "Brock", "Robinson"),
+    (18, "7:00 PM", "North Crowley", "Sheldon King"),
+    (19, "11:00 AM", "Frisco Lone Star", "Comal Smithson Valley"),
+    (19, "3:00 PM", "Lindale", "Stephenville"),
+    (19, "7:00 PM", "Allen", "Katy"),
+)
+
+def championship_schedule():
+    return [
+        {"away": away, "home": home, "date_obj": datetime(2026, 12, day),
+         "time": kickoff, "stadium": "AT&T Stadium", "city": "Arlington",
+         "coordinates": (32.7473, -97.0945), "source": UIL_FINALS_URL}
+        for day, kickoff, away, home in UIL_FINALS_2026
+    ]
+
+def preserve_championship_results(games, previous):
+    """Keep any verified Week 17 results through schedule-only rebuilds."""
+    def key(game):
+        return game["dateISO"], tuple(sorted((norm(game["away"]), norm(game["home"]))))
+    finals = {key(g): g for g in previous if g.get("status") == "Final"}
+    for game in games:
+        prior = finals.get(key(game))
+        if prior is not None:
+            # Keep score columns aligned even if the source reversed the teams.
+            same_side = norm(prior["away"]) == norm(game["away"])
+            game.update(status="Final", winner=prior.get("winner"),
+                        awayScore=prior.get("awayScore" if same_side else "homeScore"),
+                        homeScore=prior.get("homeScore" if same_side else "awayScore"))
+
 def playoff_page(week):
     if week in PUBLISHED_PLAYOFF_PAGES:
         return PUBLISHED_PLAYOFF_PAGES[week]
@@ -442,6 +482,8 @@ def playoff_page(week):
     return None
 
 def parse_playoff_week(week):
+    if week == 17 and YEAR == 2026:
+        return championship_schedule()
     url = playoff_page(week)
     if not url:
         print(f"Playoff week {week}: source schedule not yet found.", flush=True)
@@ -515,10 +557,13 @@ def add_playoff_games(season, schools, class_by_team):
             if norm(g["city"]) == norm("Birdville") and "fine arts" in g["stadium"].lower():
                 g["city"] = "North Richland Hills"
             city_points = by_city.get(norm(g["city"]), [])
-            if not city_points:
+            if "coordinates" in g:
+                lat, lng = g["coordinates"]
+            elif city_points:
+                lat = sum(float(p["lat"]) for p in city_points) / len(city_points)
+                lng = sum(float(p["lng"]) for p in city_points) / len(city_points)
+            else:
                 continue
-            lat = sum(float(p["lat"]) for p in city_points) / len(city_points)
-            lng = sum(float(p["lng"]) for p in city_points) / len(city_points)
             cls_a = class_by_team.get(norm(g["away"]), "4A")
             cls_b = class_by_team.get(norm(g["home"]), "4A")
             tq, rt, mq, imp = components(g["away"], g["home"], cls_a, cls_b)
@@ -670,6 +715,8 @@ def main():
                     season[key]["games"] = old.get(key, {}).get("games", [])
         except (ValueError, OSError) as exc:
             print(f"WARNING: existing playoff fallback unavailable: {exc}")
+
+    preserve_championship_results(season["17"]["games"], old_season.get("17", {}).get("games", []))
 
     for wk in season.values():
         wk["games"].sort(key=game_score,reverse=True)
